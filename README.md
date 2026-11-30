@@ -13,7 +13,7 @@
 
 SCImago Journal & Country Rank provides valuable estimates of academic journals' prestige. The data is freely available at https://www.scimagojr.com and is distributed for deeper analysis in forms of .csv and .xlsx files. I downloaded all the files and pooled them together, ready to be used in R.
 
-![](https://ikashnitsky.phd/sjrdata/inst/figures/sjr-nature-science.png)
+![](/inst/figures/sjr-nature-science.png)
 
 # How to use `sjrdata`
 
@@ -39,15 +39,15 @@ Basically, all the package gives you three easily accessible data frames: `sjr_j
 
 # Example plots using a subset of demographic journals
 
-You can see the script generating these plots [here](https://ikashnitsky.phd/sjrdata/dev/examples-compare-journals.R)
+You can see the script generating these plots [here](/dev/examples-compare-journals.R)
 
-![](https://ikashnitsky.phd/sjrdata/inst/figures/sjr-dem-journals.png)
+![](/inst/figures/sjr-dem-journals.png)
 
-![](https://ikashnitsky.phd/sjrdata/inst/figures/sjr-dem-vs-2years-cite.png)
+![](/inst/figures/sjr-dem-vs-2years-cite.png)
 
-![](https://ikashnitsky.phd/sjrdata/inst/figures/sjr-dem-perc-female.png)
+![](/inst/figures/sjr-dem-perc-female.png)
 
-![](https://ikashnitsky.phd/sjrdata/inst/figures/sjr-total-n-journals.png)
+![](/inst/figures/sjr-total-n-journals.png)
 
 
 ***
