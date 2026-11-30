@@ -4,3 +4,7 @@
 ^_config.yml
 ^dev$
 ^cran-comments\.md$
+^_pkgdown\.yml$
+^docs$
+^pkgdown$
+^\.github$

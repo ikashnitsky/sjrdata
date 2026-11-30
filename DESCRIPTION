@@ -17,6 +17,6 @@ LazyData: true
 LazyDataCompression: xz
 Depends: 
     R (>= 3.5)
-URL: https://github.com/ikashnitsky/sjrdata
+URL: https://github.com/ikashnitsky/sjrdata, https://ikashnitsky.phd/sjrdata/
 License: MIT + file LICENSE
 Config/roxygen2/version: 8.0.0
