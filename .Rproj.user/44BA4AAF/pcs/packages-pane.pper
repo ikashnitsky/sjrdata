@@ -1,7 +1,0 @@
-{
-    "installOptions": {
-        "installFromRepository": true,
-        "libraryPath": "C:/Users/DstMove/scoop/persist/r/site-library",
-        "installDependencies": true
-    }
-}
