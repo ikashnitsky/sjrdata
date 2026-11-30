@@ -2,7 +2,7 @@ pandoc: 3.8.3
 pkgdown: 2.2.1
 pkgdown_sha: ~
 articles: {}
-last_built: 2026-11-30T21:31Z
+last_built: 2026-11-30T21:34Z
 urls:
   reference: https://ikashnitsky.phd/sjrdata/reference
   article: https://ikashnitsky.phd/sjrdata/articles
