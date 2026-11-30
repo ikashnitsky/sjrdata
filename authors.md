@@ -11,7 +11,7 @@
 ## Citation
 
 Source:
-[`DESCRIPTION`](https://github.com/ikashnitsky/sjrdata/blob/master/DESCRIPTION)
+[`DESCRIPTION`](https://github.com/ikashnitsky/sjrdata/blob/main/DESCRIPTION)
 
 Kashnitsky I (2026). *sjrdata: SCImago Journal & Country Rank Data,
 Ready for R*. R package version 1.0.25,
